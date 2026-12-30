@@ -1,0 +1,31 @@
+{
+  "name": "recipe-book-api",
+  "version": "1.0.0",
+  "description": "A RESTful Recipe Book API for managing recipes, ingredients, and meal plans using Express, SQLite, and OpenAPI/Swagger.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "build": "node scripts/build-check.js",
+    "seed": "node src/db/seed.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": [
+    "rest",
+    "api",
+    "express",
+    "sqlite",
+    "openapi",
+    "swagger",
+    "recipes"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "js-yaml": "^4.1.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
